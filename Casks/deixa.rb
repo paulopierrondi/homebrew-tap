@@ -1,6 +1,6 @@
 cask "deixa" do
-  version "0.4.3"
-  sha256 "e768acb5b184399df194237e6930ec51a3500e6841eb567636a43c2262bf872d"
+  version "0.4.6"
+  sha256 "5e9421d85fb99f43fb4c984d9fcc9ee6ea2b6cc947c14d83699a99a16c366abe"
 
   url "https://github.com/paulopierrondi/deixa/releases/download/v#{version}/Deixa-#{version}-arm64.dmg"
   name "Deixa"
