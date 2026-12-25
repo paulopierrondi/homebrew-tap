@@ -1,10 +1,10 @@
 cask "deixa" do
-  version "0.7.0"
-  sha256 "0335b39bd1725c9164d3d96295f66ab2157960ed0847fa727bb1b77a8a54ca18"
+  version "0.8.1"
+  sha256 "a90a746762d821387a2e67d0a57c7d0ddea79215bc936c52b330f57f7749fc23"
 
   url "https://github.com/paulopierrondi/deixa/releases/download/v#{version}/Deixa-#{version}-arm64.dmg"
   name "Deixa"
-  desc "Local-first macOS meeting copilot with Whisper, Gemma 4, offline OCR and SVG"
+  desc "Local-first meeting copilot with Whisper, local AI, translations and Eco mode"
   homepage "https://github.com/paulopierrondi/deixa"
 
   livecheck do
@@ -12,8 +12,8 @@ cask "deixa" do
     strategy :github_latest
   end
 
-  depends_on macos: :sequoia
   depends_on arch: :arm64
+  depends_on macos: :sequoia
 
   app "Deixa.app"
 
